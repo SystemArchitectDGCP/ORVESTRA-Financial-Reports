@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "ORVESTRA™ Financial Reports",
+  "url": "https://github.com/SystemArchitectDGCP/ORVESTRA-Financial-Reports",
+  "description": "Public archive of authorized ORVESTRA financial disclosures.",
+  "inLanguage": "en",
+  "copyrightHolder": {
+    "@type": "Person",
+    "name": "P’Toh",
+    "jobTitle": "System Architect"
+  },
+  "license": "https://github.com/SystemArchitectDGCP/ORVESTRA-Financial-Reports/blob/main/LICENSE.md",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Framework",
+      "value": "DGCP™"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "License identifier",
+      "value": "DGCP | MMFARM-POL-2025"
+    }
+  ]
+}
