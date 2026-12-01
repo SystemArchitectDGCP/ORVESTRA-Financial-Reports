@@ -1,6 +1,6 @@
 # ORVESTRA™ | Monthly Financial Report
 
-Template version: 1.0
+Template version: 1.1
 
 <!-- Template only. Complete applicable fields with authorized information before publication. Remove instructional comments from the released report. -->
 
@@ -54,6 +54,8 @@ Presentation currency: [ISO 4217 code]
 ## 7. Notes and Comparative Information
 
 [Coverage, unavailable information, material changes, corrections and relevant disclosures. Use zero only for verified nil amounts. Do not imply independent audit.]
+
+Public disclosure is limited to information necessary for the stated reporting purpose. Original receipts, invoices, payment evidence, personal data and confidential financial records are retained internally. Individual tool and service provider names are excluded. Underlying financial evidence remains subject to authorized verification and applicable legal requirements.
 
 ## 8. Record Reference
 
