@@ -24,7 +24,13 @@ Intellectual property rights, development expenditure, accounting recognition an
 
 ## 4. Publication and Confidentiality
 
-Only authorized disclosures shall be published. Private evidence, personal financial information and proprietary materials remain outside the public reporting scope unless expressly authorized.
+Only authorized disclosures shall be published. ORVESTRA™ applies privacy by design and minimum necessary disclosure to public financial reporting.
+
+All original receipts, invoices, payment confirmations and supporting financial evidence shall remain within the internal financial record system. Personal data, private financial information, transaction identifiers, account details and confidential operational information shall not be publicly disclosed. Public reports shall use authorized financial classifications and aggregated amounts without identifying individual tools or service providers.
+
+Institutional credibility is supported by demonstrable work, documented outputs and verifiable public records. These records do not replace underlying financial evidence. Internal evidence shall remain available for authorized verification and applicable legal requirements.
+
+Disclosure limitations shall not result in materially misleading financial reporting.
 
 Publication does not establish independent audit, legal entity status or regulatory compliance.
 
